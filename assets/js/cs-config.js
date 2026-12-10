@@ -1,4 +1,4 @@
-/* Configuração pública dos módulos (sem segredos). Tracking 'direct' com IDs null: nenhum script externo carrega. */
+/* Configuração pública dos módulos (sem segredos). Tracking 'gtm': só dataLayer.push; as tags ficam no container GTM. */
 window.CS_CONFIG = {
   siteId: 'bulldog-flooring',
   lead: {
@@ -8,11 +8,11 @@ window.CS_CONFIG = {
   },
   serviceArea: { zips: [], outOfArea: 'accept-with-message' },
   tracking: {
-    mode: 'direct',
+    mode: 'gtm',
     ga4: null,
     metaPixel: null,
     googleAds: null,
-    gtm: null,
+    gtm: 'GTM-MQCP93W',
     consentDefault: 'granted',
     leadValue: null,
     debugParam: 'cs_debug'
